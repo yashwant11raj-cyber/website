@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Saffron Spoon - Contact Us</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">
+          <svg
+            class="mascot"
+            width="110"
+            height="150"
+            viewBox="0 0 120 160"
+            aria-label="Saffy the Spoon mascot"
+          >
+            <rect
+              x="54"
+              y="122"
+              width="12"
+              height="34"
+              rx="6"
+              fill="#F4A300"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <ellipse
+              cx="60"
+              cy="85"
+              rx="38"
+              ry="42"
+              fill="#F4A300"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <circle cx="48" cy="80" r="4.5" fill="#2E2A27" />
+            <circle cx="72" cy="80" r="4.5" fill="#2E2A27" />
+            <ellipse
+              cx="38"
+              cy="95"
+              rx="7"
+              ry="4"
+              fill="#E8743B"
+              opacity="0.6"
+            />
+            <ellipse
+              cx="82"
+              cy="95"
+              rx="7"
+              ry="4"
+              fill="#E8743B"
+              opacity="0.6"
+            />
+            <path
+              d="M48 98 Q60 112 72 98"
+              fill="none"
+              stroke="#2E2A27"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <circle
+              cx="44"
+              cy="28"
+              r="15"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <circle
+              cx="60"
+              cy="20"
+              r="16"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <circle
+              cx="76"
+              cy="28"
+              r="15"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <rect
+              x="40"
+              y="38"
+              width="40"
+              height="16"
+              rx="3"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+          </svg>
+          <div class="brand">
+            <h1>THE SAFFRON SPOON</h1>
+            <p class="tagline">Where every spoonful tells a story</p>
+          </div>
+        </div>
+      </header>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="administration.html">Administration</a></li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <!-- ADD PHOTO: banner background is set in style.css (.contact-banner) -> images/contact-banner.jpg -->
+        <div class="banner contact-banner">
+          <h2>Let's Share a Table</h2>
+          <p>
+            Reserve your spot, ask us a question, or simply say hello. Saffy the
+            Spoon loves good company and a warm welcome is always waiting for
+            you.
+          </p>
+        </div>
+
+        <!-- Quick contact cards -->
+        <div class="info-grid">
+          <div class="info-card">
+            <span class="icon">📍</span>
+            <h3>Visit Us</h3>
+            <p>
+              45, Main Road, Near Bus Stand,<br />Ramanathapuram,<br />Tamil
+              Nadu - 623501, India
+            </p>
+          </div>
+          <div class="info-card">
+            <span class="icon">📞</span>
+            <h3>Call Us</h3>
+            <p>+91 98765 43210<br />+91 4567 234 567</p>
+          </div>
+          <div class="info-card">
+            <span class="icon">✉️</span>
+            <h3>Write to Us</h3>
+            <p>hello@saffronspoon.com<br />booking@saffronspoon.com</p>
+          </div>
+          <div class="info-card">
+            <span class="icon">🕑</span>
+            <h3>Opening Hours</h3>
+            <p>
+              Mon - Fri: 2pm - 10pm<br />Sat: 2pm - 11pm<br />Sun: 2pm - 9pm
+            </p>
+          </div>
+        </div>
+
+        <!-- Reservation form + map -->
+        <div class="contact-layout">
+          <div class="form-box">
+            <h2>Reserve Your Table</h2>
+            <form action="#" method="post">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+              />
+
+              <div class="form-row">
+                <div>
+                  <label for="email">E-mail</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                  />
+                </div>
+                <div>
+                  <label for="phone">Phone</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+91 00000 00000"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="date">Date</label>
+                  <input type="date" id="date" name="date" />
+                </div>
+                <div>
+                  <label for="guests">Guests</label>
+                  <select id="guests" name="guests">
+                    <option>1 - 2 people</option>
+                    <option>3 - 4 people</option>
+                    <option>5 - 8 people</option>
+                    <option>9 or more</option>
+                  </select>
+                </div>
+              </div>
+
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell Saffy about your special occasion..."
+              ></textarea>
+
+              <button type="submit" class="btn">Book My Table</button>
+            </form>
+          </div>
+
+          <div class="map-box">
+            <h2>Find Us Here</h2>
+            <!-- ADD PHOTO HERE: images/map.jpg (screenshot of your location map) -->
+            <img
+              src="images/map.jpg"
+              alt="Map showing The Saffron Spoon location"
+            />
+            <p>
+              Look for the golden spoon above our door. Free parking is
+              available right beside the restaurant.
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-logo">
+          <svg
+            width="45"
+            height="60"
+            viewBox="0 0 120 160"
+            aria-label="Saffy the Spoon"
+          >
+            <rect
+              x="54"
+              y="122"
+              width="12"
+              height="34"
+              rx="6"
+              fill="#F4A300"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <ellipse
+              cx="60"
+              cy="85"
+              rx="38"
+              ry="42"
+              fill="#F4A300"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <circle cx="48" cy="80" r="4.5" fill="#2E2A27" />
+            <circle cx="72" cy="80" r="4.5" fill="#2E2A27" />
+            <path
+              d="M48 98 Q60 112 72 98"
+              fill="none"
+              stroke="#2E2A27"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <circle
+              cx="44"
+              cy="28"
+              r="15"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <circle
+              cx="60"
+              cy="20"
+              r="16"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <circle
+              cx="76"
+              cy="28"
+              r="15"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+            <rect
+              x="40"
+              y="38"
+              width="40"
+              height="16"
+              rx="3"
+              fill="#ffffff"
+              stroke="#6B2737"
+              stroke-width="3"
+            />
+          </svg>
+        </div>
+        <p>&copy; 2026 The Saffron Spoon. All rights reserved.</p>
+        <!-- WRITE YOUR NAME BELOW: replace YOUR NAME HERE -->
+        <p>
+          Designed and Developed by <span class="name">YASHWANT RAJ P</span>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
